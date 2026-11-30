@@ -5577,10 +5577,6 @@ header.style-3 .main-menu ul li.menu-item-has-children > i {
 
 footer {
   background-color: #FFF5ED;
-  background-image: url(../images/bg/footer2-bg.png);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center center;
 }
 @media (max-width: 991px) {
   footer .footer-items {
@@ -5807,9 +5803,6 @@ footer .border-top {
   border-top: 1px solid;
   border-color: rgba(0, 29, 35, 0.05);
   padding: 20px 0;
-}
-footer.style2 {
-  background-image: url(../images/bg/footer2-bg.png);
 }
 @media (max-width: 991px) {
   footer.style2 .footer-widget {
