@@ -43,6 +43,14 @@ There is one sitter. A pending or confirmed booking makes that time unavailable 
 A 15-minute travel buffer is kept between bookings. An in-house sitting stay blocks those whole days.
 Clients can book from 12 hours ahead up to 90 days out. All of these numbers are in the config file.
 
+## Screenshots
+
+See the [`screenshots/`](screenshots/) folder for the front end, client area and admin area on desktop and phone.
+
+| Home page | Pet profile | Admin dashboard |
+|---|---|---|
+| <img src="screenshots/front-end/02-home-phone.jpg" alt="Home page on a phone" width="240"> | <img src="screenshots/client/08-pet-profile-phone.jpg" alt="Pet profile on a phone" width="240"> | <img src="screenshots/admin/02-today-dashboard-phone.jpg" alt="Admin dashboard on a phone" width="240"> |
+
 ## Deploying to GoDaddy (cPanel)
 
 1. **Create the database.** In cPanel, open **MySQL Databases** and:
